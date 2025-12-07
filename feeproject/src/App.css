@@ -1,0 +1,15 @@
+#T1{border: 2px solid blue;border-radius: 20px;margin-left: 350px;margin-top: 50px;}
+
+#T2{border: 2px solid blue;border-radius: 20px;margin-left: 300px;margin-top: 50px;}
+
+button{background-color: purple;color: white;border-radius: 5px;padding: 5px;margin-left: 15px;}
+
+.Signup{font-size: 20px; text-align: center; height: 450px;width: 550px;border: 4px solid blue;
+        border-radius: 20px;margin-left: 400px;margin-top: 50px;background-color: black;color: white;}
+
+input{padding: 10px;border-radius: 10px;}
+
+#b1{padding: 10px;width: 150px;margin-top: 20px;background-color: darkgreen;border: 2px solid darkblue;}
+
+.Login{font-size: 20px; text-align: center; height: 450px;width: 550px;border: 4px solid blue;
+        border-radius: 20px;margin-left: 400px;margin-top: 50px;background-color: black;color: white;}
